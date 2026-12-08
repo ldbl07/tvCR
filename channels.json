@@ -214,7 +214,7 @@
     {
       "number": 23,
       "name": "ESPN 5",
-      "url": "http://181.119.177.253:8000/play/a04y/index.m3u8",
+      "url": "http://138.59.177.78:9999/play/a0ko/index.m3u8",
       "category": "Deportes",
       "logo": "https://raw.githubusercontent.com/ldbl07/tvCR/main/logos/espn5.png",
       "epgId": "Canal.ESPN.5.(Costa.Rica).cr",
